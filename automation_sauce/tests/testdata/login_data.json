@@ -1,0 +1,8 @@
+ [
+        {"username": "stand_sauce", "password": "secre_sauce"},
+        {"username": "wrong_user", "password": "secret_sauce"},
+        {"username": "standard_user", "password": "wrong_pass"},
+        {"username": "a s d f ", "password": "secr et_s auce"},
+        {"username": "测试用户", "password": "测试密码"},
+        {"username":"!@#$#$43","password":"123343f"}
+ ]
